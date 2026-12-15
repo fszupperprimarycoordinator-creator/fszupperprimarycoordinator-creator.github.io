@@ -1,4 +1,4 @@
-import{c as R,f as q,j as e,aY as A,aZ as D,x as E,a_ as B,a$ as U,b0 as Q,b1 as M,b2 as O,b3 as P,b4 as H,e as K,u as Y,b as F,a as I,P as _,o as G,E as J,G as V,t as W,C as T,aM as Z,ax as X}from"./index-Bqh8XxKS.js";import{r as o,L as z}from"./react-BQGewAqU.js";import{g as ee,a as ae,r as se,h as te,s as L,c as ne,D as le,R as ie,b as re,l as oe}from"./quran-CcQcmjks.js";import{L as de}from"./languages-D6-ahb-k.js";import"./data-C1ARUAJH.js";/**
+import{c as R,f as q,j as e,aY as A,aZ as D,x as E,a_ as B,a$ as U,b0 as Q,b1 as M,b2 as O,b3 as P,b4 as H,e as K,u as Y,b as F,a as I,P as _,o as G,E as J,G as V,t as W,C as T,aM as Z,ax as X}from"./index-D8e6KzYo.js";import{r as o,L as z}from"./react-BQGewAqU.js";import{g as ee,a as ae,r as se,h as te,s as L,c as ne,D as le,R as ie,b as re,l as oe}from"./quran-CcQcmjks.js";import{L as de}from"./languages-DLweArw8.js";import"./data-C1ARUAJH.js";/**
  * @license lucide-react v0.460.0 - ISC
  *
  * This source code is licensed under the ISC license.

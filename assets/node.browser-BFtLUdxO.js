@@ -1,0 +1,1 @@
+import{A as e}from"./coach-VCMMFHBK.js";import"./index-D8e6KzYo.js";import"./react-BQGewAqU.js";import"./data-C1ARUAJH.js";import"./aiKeys-RMWjkNKa.js";function n(o){return new Proxy({},{get(i,t){if(typeof t!="symbol")throw new e(`\`${o}.${t}\` is not available in this environment; it needs a Node.js-compatible runtime`)}})}const f=n("fs"),l=n("path");export{f as fs,l as path};
