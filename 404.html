@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b1512" />
+    <meta name="description" content="Baraka Tracker — a private, prayer-anchored companion for Taqwa, worship and halal rizq." />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Baraka" />
+    <link rel="icon" type="image/svg+xml" href="/icons/icon.svg" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <title>Baraka Tracker</title>
+    <script>
+      // Apply the saved theme before first paint to avoid a flash.
+      try {
+        var p = JSON.parse(localStorage.getItem('baraka:ui') || '{}');
+        var root = document.documentElement;
+        if (p.theme === 'light') root.classList.remove('dark');
+        if (p.language === 'ar') { root.setAttribute('dir', 'rtl'); root.setAttribute('lang', 'ar'); }
+        if (p.fontScale) root.style.fontSize = (16 * p.fontScale) + 'px';
+        if (p.highContrast) root.classList.add('hc');
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/assets/index-BSZ7ubaB.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-BoDXor-r.js">
+    <link rel="modulepreload" crossorigin href="/assets/data-5IXAOW3V.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-li6-y0Zg.css">
+  <link rel="manifest" href="/manifest.webmanifest"></head>
+  <body>
+    <div id="root"></div>
+    <noscript>Baraka Tracker needs JavaScript enabled.</noscript>
+  </body>
+</html>
